@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChillFOLIO — un folio All-Weather posé. Un coup d'œil par mois.</title>
+  <meta name="description" content="Folio multi-classes diversifié, déclinable en trois profils. Quatre classes, un signal mensuel par classe, backtesté sur 20 ans.">
+
+  <!-- OpenGraph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ChillFOLIO — un folio All-Weather posé.">
+  <meta property="og:description" content="Trois profils, quatre classes, un coup d'œil par mois.">
+  <meta property="og:url" content="https://investchill.github.io/chillfolio/">
+  <meta property="og:site_name" content="ChillFOLIO">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ChillFOLIO — un folio All-Weather posé.">
+  <meta name="twitter:description" content="Trois profils, quatre classes, un coup d'œil par mois.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/styles.css?v=1">
+</head>
+<body>
+
+  <!-- ============== NAV TOP ============== -->
+  <nav class="topnav" aria-label="Navigation principale">
+    <div class="wrap">
+      <a href="#" class="brand" aria-label="ChillFOLIO accueil">
+        <span class="brand-name">ChillFOLIO</span>
+      </a>
+      <div class="topnav-links">
+        <a href="#profils">3 profils</a>
+        <a href="#classes">4 classes</a>
+        <a href="#galaxie">Galaxie</a>
+        <a href="#how">Comment</a>
+        <a href="https://github.com/investchill/chillfolio">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="wordmark">CHILLFOLIO · ALL-WEATHER</div>
+      <h1>Un folio posé.</h1>
+      <p class="tagline">Trois profils, quatre classes, un coup d'œil par mois.</p>
+      <div class="cta">
+        <a href="#profils" class="btn btn-primary">Voir les 3 profils</a>
+        <a href="#galaxie" class="btn btn-secondary">Galaxie InvestChill</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== TROIS PROFILS ============== -->
+  <section id="profils">
+    <div class="wrap">
+      <h2>Trois profils, une seule mécanique</h2>
+      <p class="section-lead">
+        Univers de classes commun aux trois profils, choix d'ETF commun par classe — <strong>seules les pondérations diffèrent</strong>.
+        Tu choisis selon ton aversion au drawdown et ton horizon d'investissement.
+      </p>
+
+      <div class="profile-grid">
+
+        <article class="profile-card profile-conservateur">
+          <div class="profile-name">Conservateur</div>
+          <div class="profile-tagline">Préservation, retraite, forte aversion au drawdown</div>
+          <div class="profile-weights">
+            15 % equities · 25 % treasuries longues<br>
+            15 % gold · 45 % cash EUR
+          </div>
+          <div class="profile-metrics">
+            <div><strong>5,2 %</strong>CAGR</div>
+            <div><strong>−14,7 %</strong>DD max</div>
+            <div><strong>0,98</strong>Sharpe</div>
+          </div>
+        </article>
+
+        <article class="profile-card profile-default">
+          <div class="profile-badge">Profil par défaut</div>
+          <div class="profile-name">Équilibré</div>
+          <div class="profile-tagline">Permanent Portfolio Browne — accumulation 10-20 ans</div>
+          <div class="profile-weights">
+            25 % equities · 25 % treasuries longues<br>
+            25 % gold · 25 % cash EUR
+          </div>
+          <div class="profile-metrics">
+            <div><strong>7,6 %</strong>CAGR</div>
+            <div><strong>−16,5 %</strong>DD max</div>
+            <div><strong>1,02</strong>Sharpe</div>
+          </div>
+        </article>
+
+        <article class="profile-card profile-dynamique">
+          <div class="profile-name">Dynamique</div>
+          <div class="profile-tagline">Tilt actions — jeune actif, horizon 20 ans et plus</div>
+          <div class="profile-weights">
+            40 % equities · 25 % treasuries longues<br>
+            25 % gold · 10 % cash EUR
+          </div>
+          <div class="profile-metrics">
+            <div><strong>9,1 %</strong>CAGR</div>
+            <div><strong>−19,9 %</strong>DD max</div>
+            <div><strong>1,02</strong>Sharpe</div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="muted">
+        Performances buy-and-hold à pondérations fixes, rebalancing mensuel, frais 0,5 %/switch.
+        Fenêtre 2002-08 → 2026-01 (20,1 ans, 241 mois). Les performances passées ne préjugent pas des performances futures.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============== QUATRE CLASSES ============== -->
+  <section id="classes">
+    <div class="wrap">
+      <h2>Quatre classes, quatre quadrants macro</h2>
+      <p class="section-lead">
+        Diversification utile par construction — chaque classe couvre un quadrant (croissance × inflation)
+        que les autres laissent découvert. Pas d'empilement.
+      </p>
+
+      <div class="class-grid">
+
+        <div class="class-card">
+          <div class="class-icon">📈</div>
+          <div class="class-name">Equities globales développés</div>
+          <div class="class-quadrant">Croissance haute · Inflation basse</div>
+          <div class="class-vehicle">PEA-éligible (synthétique UCITS)</div>
+        </div>
+
+        <div class="class-card">
+          <div class="class-icon">🏦</div>
+          <div class="class-name">Treasuries longues US</div>
+          <div class="class-quadrant">Croissance basse · Inflation basse</div>
+          <div class="class-vehicle">CTO uniquement (PFU 31,4 %)</div>
+        </div>
+
+        <div class="class-card">
+          <div class="class-icon">🪙</div>
+          <div class="class-name">Gold</div>
+          <div class="class-quadrant">Croissance basse · Inflation haute</div>
+          <div class="class-vehicle">CTO (PEA non disponible)</div>
+        </div>
+
+        <div class="class-card">
+          <div class="class-icon">💶</div>
+          <div class="class-name">Cash EUR</div>
+          <div class="class-quadrant">Trésorerie productive · Liquidité</div>
+          <div class="class-vehicle">Livrets réglementés FR (exonérés sous plafond)</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== GALAXIE ============== -->
+  <section id="galaxie">
+    <div class="wrap">
+      <h2>Galaxie InvestChill</h2>
+      <p class="section-lead">
+        ChillFOLIO n'opère rien lui-même — c'est un folio <em>chapeau</em>.
+        Chaque classe retenue ouvre un sous-projet sibling qui pilote son signal mensuel mécanique.
+      </p>
+
+      <div class="sibling-grid">
+
+        <a href="https://investchill.github.io/chillbtc/" class="sibling-card sibling-live">
+          <div class="sibling-status">🟢 LIVE</div>
+          <div class="sibling-name">ChillBTC</div>
+          <div class="sibling-class">Bitcoin · cas particulier hors PEA</div>
+          <div class="sibling-cta">Voir la landing →</div>
+        </a>
+
+        <div class="sibling-card sibling-wip" aria-disabled="true">
+          <div class="sibling-status">🟡 PHASE 0 AMORÇAGE</div>
+          <div class="sibling-name">ChillEquities</div>
+          <div class="sibling-class">Equities globales développés</div>
+          <div class="sibling-cta">Bientôt</div>
+        </div>
+
+        <div class="sibling-card sibling-wip" aria-disabled="true">
+          <div class="sibling-status">🟡 PHASE 0 AMORÇAGE</div>
+          <div class="sibling-name">ChillTreasuries</div>
+          <div class="sibling-class">Treasuries longues US</div>
+          <div class="sibling-cta">Bientôt</div>
+        </div>
+
+        <div class="sibling-card sibling-wip" aria-disabled="true">
+          <div class="sibling-status">🟡 PHASE 0 AMORÇAGE</div>
+          <div class="sibling-name">ChillGold</div>
+          <div class="sibling-class">Gold</div>
+          <div class="sibling-cta">Bientôt</div>
+        </div>
+
+      </div>
+
+      <p class="muted">
+        Cash EUR n'a pas de sibling : géré hors moteur via les livrets réglementés FR (livret A, LDDS, LEP)
+        et, au-delà du plafond, les fonds monétaires UCITS EUR. Pilotage manuel, hors scope d'un backtest mensuel.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============== HOW ============== -->
+  <section id="how" class="how">
+    <div class="wrap">
+      <h2>Comment ça marche — en 1 minute</h2>
+      <p>
+        L'idée <strong>All-Weather</strong> (Ray Dalio) : aucun régime macro ne dure.
+        Le folio doit contenir au moins un actif qui performe dans chacun des 4 quadrants
+        (croissance haute / basse × inflation haute / basse).
+      </p>
+      <p>ChillFOLIO décline cette idée en grand-public, français, mécanique :</p>
+      <ul>
+        <li><strong>4 classes seulement.</strong> Chaque classe couvre un quadrant. Pas d'empilement, pas de redondance — corrélations mesurées et seuil ρ &lt; 0,7 entre classes retenues.</li>
+        <li><strong>3 profils, 3 pondérations.</strong> Univers commun, seules les pondérations diffèrent. Différenciation par poids, pas par sélection de classes.</li>
+        <li><strong>Un coup d'œil par mois.</strong> Chaque sibling publie son signal le 1ᵉʳ du mois. Tu lis, tu appliques, tu oublies. Cumulé sur tous les siblings : quelques minutes maximum.</li>
+        <li><strong>Décision figée</strong> jusqu'à la revue annuelle (1ᵉʳ janvier). Pas de discrétionnaire, pas de news, pas de "j'ai un sentiment". La règle est mécanique.</li>
+        <li><strong>Anti-overfit.</strong> 1 ou 2 paramètres maximum par signal, plateau de stabilité exigé, frais conservateurs intégrés, walk-forward et leave-one-cycle-out quand l'historique le permet.</li>
+        <li><strong>Open-source.</strong> Repo public, license CC BY-NC-SA 4.0. Tu peux cloner, vérifier, contribuer.</li>
+      </ul>
+      <p>
+        Cible primaire : drawdown maximum tenu par profil (≤ 15 %, ≤ 20 %, ≤ 30 % respectivement).
+        Cible secondaire : la diversification doit diviser par 2 le pire drawdown de chaque classe risquée constituante.
+        Pas plus compliqué.
+      </p>
+
+      <p style="margin-top: 28px; text-align: center;">
+        <a href="methodologie.html" class="btn btn-secondary" aria-label="Méthodologie complète">
+          📖 Méthodologie complète — pourquoi 3 profils, classes retenues, classes écartées →
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============== DISCLAIMER ============== -->
+  <section class="disclaimer">
+    <div class="wrap">
+      <h2>⚠️ Disclaimer</h2>
+      <p>
+        <strong>ChillFOLIO n'est pas un conseil en investissement.</strong>
+        Les performances passées ne préjugent pas des performances futures.
+        Chaque classe d'actif comporte un risque de perte en capital propre.
+        Tu es seul responsable de tes décisions d'investissement.
+        ChillFOLIO est un outil éducatif fourni sans garantie au titre de la licence CC BY-NC-SA 4.0.
+        Avant d'investir, consulte un conseiller financier si tu as le moindre doute.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer>
+    <div class="wrap">
+      <p>
+        © 2026 ChillFOLIO ·
+        <a href="https://github.com/investchill/chillfolio/blob/main/LICENSE">CC BY-NC-SA 4.0</a> ·
+        partie de la <a href="https://github.com/investchill">galaxie InvestChill</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

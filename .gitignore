@@ -1,0 +1,96 @@
+# ============================================================
+# ChillFOLIO — .gitignore
+# ============================================================
+# Topologie de branches (héritée de ChillBTC) :
+#   main   = atelier privé complet (TOUT, y compris les fichiers ci-dessous)
+#   public = sous-ensemble safe servi sur GitHub Pages
+#
+# Ce .gitignore est lu par la branche `public` : il définit ce qui est
+# considéré comme PRIVÉ et donc exclu de la publication.
+#
+# Synchronisation unidirectionnelle : public → main uniquement.
+# Jamais main → public sans validation explicite ligne par ligne.
+# Cf. règle "STRICT GUARDRAIL — NO LEAK" en mémoire projet.
+# ============================================================
+
+# --- Atelier méthode (chemin critique privé) ---------------
+# Doc en cours d'élaboration, hypothèses non validées, choix
+# perso de l'utilisateur. À ne jamais publier en l'état.
+01-charte.md
+02-classes-candidates.md
+03-protocole-backtest.md
+04-fiches-classes/
+05-resultats-backtests.md
+06-folio-cible.md
+07-revue-annuelle.md
+08-journal.md
+CLAUDE.md
+ROADMAP.md
+
+# Notes de lecture / bibliographie privée (annotations perso).
+# Si une note clean est destinée à publication, la copier dans
+# docs/ ou dans le sibling correspondant.
+refs/
+
+# --- Données financières et configuration personnelles -----
+# Capital, perfs réelles, plans de transition, journal d'application.
+# Patterns issus de ChillBTC (perso-legacy/, transition_journal.csv).
+perso-legacy/
+09-transition-*.md
+**/transition_journal.csv
+**/perso_*.csv
+**/perso_*.md
+
+# --- Transcripts et sessions agent (privés intégralement) --
+ai_docs/*
+!ai_docs/.gitkeep
+
+# --- Configuration locale agent ----------------------------
+.claude/settings.local.json
+
+# --- Secrets et credentials --------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets.*
+credentials.*
+api_keys.*
+.envrc
+
+# --- Python / engine ---------------------------------------
+**/__pycache__/
+**/*.py[oc]
+**/.venv/
+**/.pytest_cache/
+**/.ruff_cache/
+engine/dist/
+engine/build/
+engine/*.egg-info/
+
+# --- Engine — sorties et caches ---------------------------
+# Les CSV proxys snapshot dans engine/data/<classe>/<source>.csv sont
+# VERSIONNÉS (reproductibilité protocole §8). Seul le cache éphémère
+# de download intermédiaire et les sorties régénérables sont ignorés.
+engine/data/cache/
+engine/output/
+
+# --- Logs locaux -------------------------------------------
+*.log
+logs/
+
+# --- Métadonnées système et IDE ---------------------------
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Jekyll local preview (GitHub Pages builds server-side) ---
+docs/_site/
+docs/.jekyll-cache/
+docs/vendor/
+docs/Gemfile
+docs/Gemfile.lock
